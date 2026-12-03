@@ -1,4 +1,5 @@
-# StockLogger — LOCAL TEST BUILD ONLY
+<img width="1237" height="86" alt="image" src="https://github.com/user-attachments/assets/efcb2cc5-1a85-4480-b70a-9907767f03f9" />
+
 
 This build previews the requested product price and inventory editing changes with fictional browser-local data. It never connects to your Supabase project. Do not upload this version to GitHub/Vercel. Production build is disabled, and the demo client refuses non-local or non-dev execution.
 
